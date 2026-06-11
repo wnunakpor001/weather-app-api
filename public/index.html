@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather API</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <p class="eyebrow">Live Weather Data</p>
+    <h1>Weather<span>API</span></h1>
+    <p class="subtitle">Real-time conditions from OpenWeatherMap</p>
+  </header>
+
+  <div class="search-wrap">
+    <div class="search-box">
+      <input
+        type="text"
+        id="cityInput"
+        placeholder="Enter a city — e.g. Accra, London, Tokyo"
+        autocomplete="off"
+      />
+      <button id="searchBtn" onclick="search()">Get Weather</button>
+    </div>
+    <p class="error-msg" id="errorMsg"></p>
+  </div>
+
+  <!-- Skeleton -->
+  <div class="skeleton" id="skeleton">
+    <div class="skel-line" style="height:20px;width:40%;margin-bottom:12px;"></div>
+    <div class="skel-line" style="height:60px;width:60%;margin-bottom:20px;"></div>
+    <div class="skel-line" style="height:14px;width:80%;margin-bottom:8px;"></div>
+    <div class="skel-line" style="height:14px;width:60%;"></div>
+  </div>
+
+  <!-- Result Card -->
+  <div class="card" id="weatherCard">
+    <div class="card-head">
+      <div class="city-block">
+        <div class="city-name" id="cityName"></div>
+        <div class="country-tag" id="countryTag"></div>
+      </div>
+      <div class="condition-block">
+        <div class="condition-icon" id="conditionIcon"></div>
+        <div class="condition-label" id="conditionLabel"></div>
+      </div>
+    </div>
+
+    <div class="temp-hero">
+      <div class="temp-current" id="tempCurrent"></div>
+      <div class="temp-unit">°C</div>
+      <div class="temp-meta">
+        <div class="temp-row">Feels like <span id="feelsLike"></span>°C</div>
+        <div class="temp-row">High <span id="tempMax"></span>°  ·  Low <span id="tempMin"></span>°</div>
+      </div>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat">
+        <div class="stat-label">Humidity</div>
+        <div class="stat-value" id="humidity"></div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Wind Speed</div>
+        <div class="stat-value" id="windSpeed"></div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Visibility</div>
+        <div class="stat-value" id="visibility"></div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Condition</div>
+        <div class="stat-value" id="conditionMain"></div>
+      </div>
+    </div>
+
+    <div class="card-foot">
+      <span class="timestamp" id="timestamp"></span>
+      <span class="live-dot"><span class="dot"></span> Live</span>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
