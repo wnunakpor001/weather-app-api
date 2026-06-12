@@ -213,10 +213,10 @@ git push origin feature-name
 
 ## 👨‍💻 Author
 
-**Wisdom Nunakpor**
-**Student @ University of Ghana, Legon**
-**BSc. Mathematical Science**
-**Aspiring Backend Dev, Data Analyst and DevOps Engineer**
+- **Wisdom Nunakpor**
+- **Student @ University of Ghana, Legon**
+- **BSc. Mathematical Science**
+- **Aspiring Backend Dev, Data Analyst and DevOps Engineer**
 
 
 GitHub Repository:
